@@ -1,0 +1,20 @@
+# Summary for John Doe
+
+## Professional Profile
+John Doe is a Full Stack Developer with 5 years of experience in building web applications.
+
+## Key Skills
+- **Languages & Frameworks:** JavaScript, TypeScript, Angular, Node.js, Express.js, Python
+- **Databases:** SQL, MongoDB
+- **Tools:** REST APIs, Git
+
+## Experience Highlights
+- **Senior Developer at Bright Apps (2022-Present):**
+  - Developed Angular dashboards and Node.js REST APIs.
+  - Utilized Python scripts for data processing.
+  - Optimized API response times through query improvements.
+- **Developer at WebWorks (2020-2022):**
+  - Created responsive web pages and managed SQL queries.
+
+## Education
+- B.Sc. in Computer Science

@@ -1,0 +1,20 @@
+SARAH JOHNSON
+Frontend Developer | 3 years experience
+
+SUMMARY
+Frontend developer focused on accessible and responsive user interfaces.
+
+SKILLS
+Angular, React, JavaScript, TypeScript, HTML, CSS, Bootstrap, Jest.
+
+EXPERIENCE
+Frontend Developer, Pixel Studio (2023-Present)
+- Built reusable Angular components.
+- Improved accessibility and responsive layouts.
+
+Junior UI Developer, DesignHub (2021-2023)
+- Converted designs into responsive web pages.
+
+EDUCATION
+B.Sc. Information Systems
+

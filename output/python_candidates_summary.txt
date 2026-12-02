@@ -1,0 +1,19 @@
+# Resume Candidates with Python Experience
+
+Based on the search results, the following candidates mention Python experience in their resumes:
+
+## 1. John Doe
+- **Skills:** JavaScript, TypeScript, Angular, Node.js, Express.js, **Python**, SQL, MongoDB, REST APIs, Git.
+- **Experience:** Used **Python** scripts for data processing. Improved API response times.
+
+## 2. Michael Brown
+- **Skills:** **Python**, Django, JavaScript, Node.js, SQL, PostgreSQL, Redis, REST APIs.
+- **Experience:** Built **Python** services and automation scripts. Integrated services with other systems.
+
+## 3. Priya Sharma
+- **Skills:** JavaScript, **Python**, Playwright, Selenium, Jest, API Testing, SQL, Git.
+- **Experience:** Used **Python** for test data preparation. Created browser automation suites.
+
+## Candidates Without Python Experience
+- David Smith
+- Sarah Johnson

@@ -1,0 +1,21 @@
+PRIYA SHARMA
+QA Automation Engineer | 4 years experience
+
+SUMMARY
+QA engineer specializing in test automation and quality processes.
+
+SKILLS
+JavaScript, Python, Playwright, Selenium, Jest, API Testing, SQL, Git.
+
+EXPERIENCE
+QA Automation Engineer, TestPro (2022-Present)
+- Created browser automation suites.
+- Used Python for test data preparation.
+- Performed API and database validation.
+
+QA Engineer, VerifyNow (2020-2022)
+- Designed and executed functional test cases.
+
+EDUCATION
+B.Tech Information Technology
+

@@ -1,0 +1,20 @@
+DAVID SMITH
+Backend Developer | 4 years experience
+
+SUMMARY
+Backend engineer experienced in API development and database design.
+
+SKILLS
+Node.js, Express.js, JavaScript, PostgreSQL, MongoDB, Docker, REST APIs, AWS.
+
+EXPERIENCE
+Backend Developer, CloudDesk (2022-Present)
+- Designed REST APIs using Node.js and Express.
+- Implemented authentication and database indexing.
+
+Junior Developer, CodeBase (2020-2022)
+- Maintained JavaScript services and SQL queries.
+
+EDUCATION
+B.E. Information Technology
+

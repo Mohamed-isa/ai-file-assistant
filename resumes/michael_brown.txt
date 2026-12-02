@@ -1,0 +1,21 @@
+MICHAEL BROWN
+Software Engineer | 6 years experience
+
+SUMMARY
+Software engineer with experience in full-stack development and automation.
+
+SKILLS
+Python, Django, JavaScript, Node.js, SQL, PostgreSQL, Redis, REST APIs, Linux.
+
+EXPERIENCE
+Software Engineer, DataPath (2021-Present)
+- Built Python services and automation scripts.
+- Integrated services with Node.js APIs.
+- Worked with SQL databases and Redis caching.
+
+Developer, SoftLane (2018-2021)
+- Developed backend services and internal tools.
+
+EDUCATION
+B.E. Computer Engineering
+

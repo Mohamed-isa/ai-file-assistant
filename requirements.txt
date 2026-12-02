@@ -1,0 +1,5 @@
+This project is implemented in JavaScript/Node.js, not Python.
+Python packages are not required. Install dependencies using:
+    npm install
+See package.json for the JavaScript dependencies.
+
